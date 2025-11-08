@@ -1,0 +1,141 @@
+# ===============================
+# 📦 Node / pnpm / TypeScript Project
+# ===============================
+
+# Dependency directories
+node_modules/
+.pnpm-store/
+.pnp/
+.pnp.js
+.npm/
+.nvmrc
+
+# Build output
+dist/
+build/
+.cache/
+.next/
+out/
+coverage/
+temp/
+tmp/
+
+# ===============================
+# ⚙️ Environment / Config
+# ===============================
+
+# Environment files (sensitive)
+.env
+.env.local
+.env.*.local
+.envrc
+
+# Local config files
+*.local.json
+*.env.example
+config/local.*
+config/development.*
+
+# ===============================
+# 🧱 Database / Prisma
+# ===============================
+
+# SQLite or local databases
+*.sqlite
+*.sqlite-journal
+*.db
+*.db-journal
+
+# Prisma generated files
+prisma/dev.db
+prisma/migrations/dev/
+prisma/.env
+.prisma/
+
+# ===============================
+# 🐳 Docker
+# ===============================
+
+# Docker local overrides
+docker-compose.override.yml
+docker-compose.local.yml
+.docker/
+docker/
+.env.docker
+*.pid
+
+# ===============================
+# 💻 IDE / Editor / OS
+# ===============================
+
+# VSCode
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains / IntelliJ / WebStorm
+.idea/
+*.iml
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+~$*
+
+# ===============================
+# 🧪 Logs / Debug / Reports
+# ===============================
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# ===============================
+# 🧰 Testing / CI / Misc
+# ===============================
+
+# Jest / Vitest / Coverage
+coverage/
+*.lcov
+.vitest/
+
+# TypeScript
+*.tsbuildinfo
+
+# Lockfiles (optional, if you only want pnpm-lock)
+package-lock.json
+yarn.lock
+
+# Keep only pnpm lockfile
+!pnpm-lock.yaml
+
+# ===============================
+# 🔒 Secrets / Keys (never commit)
+# ===============================
+
+*.pem
+*.key
+*.crt
+*.p12
+*.cer
+*.csr
+*.pfx
+secret.*
+secrets/
+keys/
